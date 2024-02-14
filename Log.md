@@ -6,4 +6,23 @@
 
 # Week 2
 
-* Hier ben ik op maandag een nieuwe opdracht om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. Hiervoor ben ik Basic-JS tutorials gaan bekijken. Dit is voor mij zeer leerzaam aangezien
+* Hier ben ik op maandag een nieuwe opdracht om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. 
+
+* Dinsdag ben ik begonnen met Basic-JS tutorials te bekijken. Ik heb hier de volgende tutorials bekeken en mee geoefend:
+
+1. JS Arrays
+2. JS Functions
+3. JS Strings
+4. JS if/else
+5. JS Loops
+6. JS Factory Functions
+
+* Woensdag
+
+1. JS
+2. JS
+3. JS
+4. JS 
+5. JS
+
+
