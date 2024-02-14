@@ -27,6 +27,7 @@
 6. JS Cloning an Object
 7. JS Template literals
 8. JS Array map
+9. JS Array Reduce
 
 
 
