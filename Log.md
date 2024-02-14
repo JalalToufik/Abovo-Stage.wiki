@@ -19,10 +19,13 @@
 
 * Woensdag
 
-1. JS
-2. JS
-3. JS
-4. JS 
-5. JS
+1. JS Constructor Functions
+2. JS Getters and Setters
+3. JS Value vs Reference 
+4. JS Let vs Var vs Constant 
+5. JS Keyword
+6. JS Cloning an Object
+7. JS Template literals
+
 
 
