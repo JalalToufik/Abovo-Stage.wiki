@@ -26,6 +26,7 @@
 5. JS Keyword
 6. JS Cloning an Object
 7. JS Template literals
+8. JS Array map
 
 
 
