@@ -8,26 +8,14 @@
 
 * Hier ben ik op maandag een nieuwe opdracht om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. 
 
-* Dinsdag ben ik begonnen met Basic-JS tutorials te bekijken. Ik heb hier de volgende tutorials bekeken en mee geoefend:
+* Dinsdag ben ik begonnen met ES6-JS tutorials te bekijken. Ik heb hier de volgende tutorials bekeken en mee geoefend:
 
-1. JS Arrays
-2. JS Functions
-3. JS Strings
-4. JS if/else
-5. JS Loops
-6. JS Factory Functions
+* - Tutorials: JS Arrays | JS Function | JS Strings | JS if/else | JS Loops | JS Factory Functions
 
 * Woensdag
 
-1. JS Constructor Functions
-2. JS Getters and Setters
-3. JS Value vs Reference 
-4. JS Let vs Var vs Constant 
-5. JS Keyword
-6. JS Cloning an Object
-7. JS Template literals
-8. JS Array map
-9. JS Array Reduce
+* - Tutorials: JS Constructor Functions | JS Getters and Setters | JS Value vs Reference | JS Let vs Var vs Constant | JS Keyword | JS Cloning an Object | JS Template literals | JS Array map
 
+* Woensdag
 
-
+* - Tutorials: JS Array Reduce | 
