@@ -8,26 +8,26 @@ In deze week ben ik druk bezig geweest met het inwerken in een Angular omgeving.
 
 Hier ben ik op maandag een nieuwe opdracht om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. 
 
-* Dinsdag ben ik begonnen met ES6-JS tutorials te bekijken. Ik heb hier de volgende tutorials bekeken en mee geoefend:
+> Dinsdag 
 
-* - Tutorials: JS Arrays | JS Function | JS Strings | JS if/else | JS Loops | JS Factory Functions
+* Hier ben ik begonnen met ES6-JS tutorials te bekijken. Ik heb hier de volgende tutorials bekeken en mee geoefend:
+* Tutorials: JS Arrays | JS Function | JS Strings | JS if/else | JS Loops | JS Factory Functions
 
-* Woensdag
+> Woensdag
 
-* - Tutorials: JS Constructor Functions | JS Getters and Setters | JS Value vs Reference | JS Let vs Var vs Constant | JS Keyword | JS Cloning an Object | JS Template literals | JS Array map
+* Tutorials: JS Constructor Functions | JS Getters and Setters | JS Value vs Reference | JS Let vs Var vs Constant | JS Keyword | JS Cloning an Object | JS Template literals | JS Array map
 
-* Donderdag
+> Donderdag
 
-* - Tutorials: JS Array Reduce | Array Filter | Inheritance | 
+* Tutorials: JS Array Reduce | Array Filter | Inheritance | 
 
 # Week 3
 
 Ik heb in week 2 een hoop geleerd over EJS6 en Js fundamentals. Deze week ga ik mij meer verdiepen in TypeScript en wat hier de fundamenten zijn.
 
-* Maandag
-
-* - Tutorial: [TypeScript for Beginners](https://www.youtube.com/watch?v=d56mG7DezGs&ab_channel=ProgrammingwithMosh) 
+> Maandag 
+* Tutorial: [TypeScript for Beginners](https://www.youtube.com/watch?v=d56mG7DezGs&ab_channel=ProgrammingwithMosh) 
 * Hier heb ik de volgende onderwerpen behandeld: Typescript Intro | Compiler | TsConfig | Debugging Ts-app | Ts - fundamentals | The 'Any' type | Arrays | Tuples | Enums | Functions | Objects |.
 
-* Dinsdag
+> Dinsdag
 
