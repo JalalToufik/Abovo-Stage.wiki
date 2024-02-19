@@ -26,5 +26,8 @@ Ik heb in week 2 een hoop geleerd over EJS6 en Js fundamentals. Deze week ga ik 
 
 * Maandag
 
-* - Tutorial: [TypeScript for Beginners](https://www.youtube.com/watch?v=d56mG7DezGs&ab_channel=ProgrammingwithMosh)
+* - Tutorial: [TypeScript for Beginners](https://www.youtube.com/watch?v=d56mG7DezGs&ab_channel=ProgrammingwithMosh) 
+* Hier heb ik de volgende onderwerpen behandeld: Typescript Intro | Compiler | TsConfig | Debugging Ts-app | Ts - fundamentals | The 'Any' type | Arrays | Tuples | Enums | Functions | Objects |.
+
+* Dinsdag
 
