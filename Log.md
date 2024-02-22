@@ -31,3 +31,19 @@ Ik heb in week 2 een hoop geleerd over EJS6 en Js fundamentals. Deze week ga ik 
 
 > Dinsdag
 
+* Tutorial: [TypeScript for Beginners](https://www.youtube.com/watch?v=d56mG7DezGs&ab_channel=ProgrammingwithMosh) 
+* Hier heb ik de volgende onderwerpen behandeld: Advanced Types | Type Aliases | Union Types | Intersection Types | Literal Types | Nullable Types | Optional Chaining.
+
+> Woensdag
+
+* Mijn collega heeft voor mij een opdracht bedacht waarbij ik een "To-do App" ga bouwen waarbij ik een Single-page ga bouwen in Angular.
+* Ik ben hier idee gaan uitschetsen en in Figma gaan uitwerken.
+* Kennis gemaakt met Material.Angular. Hier zijn alle componenten te vinden die ze gebruiken en heb ik geleerd hoe ik dit ook kan gebruiken in Figma en in mijn code.
+
+> Donderdag
+
+* Angular app opbouwen en installaties uitgevoerd met nieuwe repo.
+* Ik ben begonnen met componenten maken en heb ook wat componenten kunnen inladen vanuit Material.Angular
+* Formulier gebouwd en verstuurd data die ik ook weer ophaal.
+* Formulier laten testen en feedback ontvangen hoe ik deze beter kan maken.
+
