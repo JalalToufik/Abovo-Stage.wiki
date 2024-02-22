@@ -6,7 +6,9 @@ In deze week ben ik druk bezig geweest met het inwerken in een Angular omgeving.
 
 # Week 2
 
-Hier ben ik op maandag een nieuwe opdracht om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. 
+> Maandag
+ 
+* Hier heb ik een nieuwe opdracht gekregen om mijn app te refactoren, aangezien er nog oude technieken werden gebruikt in de tutorial. Dit vond ik vrij lastig en heb ik besproken met mijn begeleider of het beter is om een stapje terug te nemen. Voor dat ik met TypeScript bezig ga zijn is het wel handig om mijn javascript skills nog even bij te spijkeren. 
 
 > Dinsdag 
 
