@@ -49,3 +49,11 @@ Ik heb in week 2 een hoop geleerd over EJS6 en Js fundamentals. Deze week ga ik 
 * Formulier gebouwd en verstuurd data die ik ook weer ophaal.
 * Formulier laten testen en feedback ontvangen hoe ik deze beter kan maken.
 
+# Week 4
+
+Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik mij weer verdiepen in Angular en ga ik weer zelfstandig een to-do applicatie bouwen.
+
+> Maandag 
+
+*
+*
