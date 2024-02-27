@@ -55,5 +55,13 @@ Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik 
 
 > Maandag 
 
-*
-*
+* Wiki gaan schrijven over mijn process met de To-do app.
+* Bug in de validatie van mijn formulier opgelost.
+* Detailpage component aangemaakt.
+
+
+> Dinsdag
+
+* Detailpage heeft nu unieke ID
+* Detailpage text aria gestyled met buttons uit de library.
+* 
