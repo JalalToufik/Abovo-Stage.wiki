@@ -64,4 +64,8 @@ Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik 
 
 * Detailpage heeft nu unieke ID
 * Detailpage text aria gestyled met buttons uit de library.
-* 
+
+> Woensdag
+
+* Material icon gebruiken bij het maken van return button.
+* Code over het maken van ID van Detailpages verbeterd.
