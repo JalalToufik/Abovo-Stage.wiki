@@ -59,7 +59,6 @@ Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik 
 * Bug in de validatie van mijn formulier opgelost.
 * Detailpage component aangemaakt.
 
-
 > Dinsdag
 
 * Detailpage heeft nu unieke ID
@@ -72,5 +71,5 @@ Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik 
 
 > Donderdag
 
-*
-*
+* Maken van een comment box, waar de gebruiker een beschrijving kan achterlaten.
+* Comment kan ook worden verwijderd.
