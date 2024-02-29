@@ -69,3 +69,8 @@ Ik heb in week 2 een hoop geleerd over TypeScript fundamentals. Deze week ga ik 
 
 * Material icon gebruiken bij het maken van return button.
 * Code over het maken van ID van Detailpages verbeterd.
+
+> Donderdag
+
+*
+*
