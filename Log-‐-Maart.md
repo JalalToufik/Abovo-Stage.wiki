@@ -4,3 +4,9 @@
 
 * Data storage behouden van de detailpage na het invoeren van comment van een Task.
 * Data behouden alleen op de gekozen detailpage en niet weergeven op de andere. 
+* Documenteren / Portflow bijwerken.
+
+> Dinsdag
+
+* Ordered list stylen met cijfers voor homepage.
+* Unordered list stylen met disk bullets via Tailwind classes.
