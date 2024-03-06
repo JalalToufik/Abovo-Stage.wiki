@@ -10,3 +10,15 @@
 
 * Ordered list stylen met cijfers voor homepage.
 * Unordered list stylen met disk bullets via Tailwind classes.
+
+> Woensdag
+
+* Portflow bijwerken.
+* Items ook kunnen verwijderen op de homepage.
+
+
+> Donderdag
+
+*
+*
+
