@@ -16,9 +16,12 @@
 * Portflow bijwerken.
 * Items ook kunnen verwijderen op de homepage.
 
-
 > Donderdag
 
-*
-*
+* Material icon toegepast op de button.
+* Responsive button op homepage.
+* Detailpage formulier verstuurd met "Enter".
+* Styling correctie. 
+
+
 
