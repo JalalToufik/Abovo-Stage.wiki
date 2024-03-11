@@ -27,4 +27,7 @@
 
 > Maandag
 
+* Status kunnen aanpassen van een item.
+* Styling correctie. 
+
 
