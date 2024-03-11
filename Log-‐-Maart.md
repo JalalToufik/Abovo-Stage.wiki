@@ -21,7 +21,6 @@
 * Material icon toegepast op de button.
 * Responsive button op homepage.
 * Detailpage formulier verstuurd met "Enter".
-* Styling correctie. 
 
 # Week 6
 
