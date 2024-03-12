@@ -29,4 +29,12 @@
 * Status kunnen aanpassen van een item.
 * Styling correctie. 
 
+> Dinsdag
+
+* Applicatie laten reviewen door collega.
+* Status aanpassen werkt op detailpage.
+* Uitzoeken om status ook op de homepage werkend te krijgen.
+
+
+
 
