@@ -35,6 +35,15 @@
 * Status aanpassen werkt op detailpage.
 * Uitzoeken om status ook op de homepage werkend te krijgen.
 
+> Woensdag
+
+* Status veranderen op homepage laten werken.
+* Feedback inlezen en begrijpen.
+
+> Donderdag
+
+* Code Refactoren.
+* 
 
 
 
