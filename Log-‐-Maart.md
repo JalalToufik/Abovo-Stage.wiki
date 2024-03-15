@@ -42,8 +42,8 @@
 
 > Donderdag
 
-* Code Refactoren.
-* 
+* Todo.service refractoren door `.set()` te gebruiken.
+
 
 
 
