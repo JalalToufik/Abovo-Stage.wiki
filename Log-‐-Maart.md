@@ -42,7 +42,14 @@
 
 > Donderdag
 
-* Todo.service refractoren door `.set()` te gebruiken.
+* Todo.service refactoren door `.set()` te gebruiken.
+
+
+# Week 7
+
+> Maandag
+
+* Verder met code refactoren.
 
 
 
