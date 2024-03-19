@@ -44,13 +44,19 @@
 
 * Todo.service refactoren door `.set()` te gebruiken.
 
-
 # Week 7
 
 > Maandag
 
 * Verder met code refactoren.
 * Portflow aanvullen.
+
+> Dinsdag
+
+* Deleteknop actief krijgen
+* Portflow aanvullen
+* Nieuw AMAI Project opzetten
+
 
 
 
