@@ -57,6 +57,13 @@
 * Portflow aanvullen
 * Nieuw AMAI Project opzetten
 
+> Woensdag
+
+* AMAI routing
+
+> Donderdag
+
+*
 
 
 
