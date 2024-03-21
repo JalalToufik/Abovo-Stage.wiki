@@ -63,7 +63,7 @@
 
 > Donderdag
 
-* AMAI componenten aanmaken
+* AMAI Upload/Tekst-prompt/Parameters/Prompt-resultaat componenten aangemaakt.
 
 
 
