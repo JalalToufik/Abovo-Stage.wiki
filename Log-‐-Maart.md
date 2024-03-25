@@ -65,6 +65,10 @@
 
 * AMAI Upload/Tekst-prompt/Parameters/Prompt-resultaat componenten aangemaakt.
 
+# Week 8
 
+> Maandag
+
+* 
 
 
