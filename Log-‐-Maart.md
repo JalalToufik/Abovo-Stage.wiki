@@ -69,6 +69,11 @@
 
 > Maandag
 
-* 
+* Layout opgebouwd 
+* Merge conflicts met main opgelost
 
+> Dinsdag
+
+* Image-upload component aangemaakt
+* Uitzoeken hoe ik een image drag & drop kan toepassen.
 
