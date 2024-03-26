@@ -74,6 +74,6 @@
 
 > Dinsdag
 
-* Image-upload component aangemaakt
-* Uitzoeken hoe ik een image drag & drop kan toepassen.
+* Image-upload component aangemaakt.
+* Uitzoeken hoe ik een image ngx-uploader kan toepassen.
 
