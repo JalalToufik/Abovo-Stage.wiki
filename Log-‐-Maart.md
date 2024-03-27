@@ -77,3 +77,7 @@
 * Image-upload component aangemaakt.
 * Uitzoeken hoe ik een image ngx-uploader kan toepassen.
 
+> Woensdag
+
+* Portflow bijwerken
+* Ngx-uploader uitvogelen.
