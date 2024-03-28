@@ -81,3 +81,9 @@
 
 * Portflow bijwerken
 * Ngx-uploader uitvogelen.
+
+> Donderdag
+
+* Portflow afmaken en inleveren
+* Teammeetings
+* Stage afronden 
